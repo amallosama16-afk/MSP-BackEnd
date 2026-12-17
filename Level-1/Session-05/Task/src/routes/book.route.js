@@ -8,4 +8,6 @@ router.get("/:id", validateId, controller.getOne);
 router.put("/:id", validateId, controller.updateBook);
 router.delete("/:id", validateId, controller.deleteBook);
 
+console.log("Registered book routes:", router.stack.map(r => r.route?.path));
+
 module.exports = router;
